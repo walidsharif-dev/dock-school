@@ -1,0 +1,26 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.000
+Can a rover learn to deliver cargo by trial and error?
+
+00:00:04.000 --> 00:00:09.000
+Train for 500 episodes. Q-learning updates each move’s value.
+
+00:00:09.000 --> 00:00:13.000
+Follow the learned route from the starting gate to the gold pad.
+
+00:00:13.000 --> 00:00:18.000
+The rover delivers in all 48 trials from four familiar starts.
+
+00:00:18.000 --> 00:00:22.000
+The shortest-path planner matches its average of 11 steps.
+
+00:00:22.000 --> 00:00:26.000
+Seal the delivery pad. The rover now faces a different yard.
+
+00:00:26.000 --> 00:00:31.000
+Train again. No route can get through these barriers.
+
+00:00:31.000 --> 00:00:36.000
+Try a new seed or change the reward for delivery.
+

@@ -1,11 +1,10 @@
-# Dock School
+# Dock School · Q-learning rover simulator
 
-Can a rover learn its route by trial and error?
+Train 500 episodes with seed 29. The greedy policy delivers in 48 of 48 trials. Those runs repeat four familiar starts on one grid.
 
-**[Try Dock School](https://walidsharif-dev.github.io/dock-school/)** · [Night Shift portfolio](https://walidsharif-dev.github.io/night-shift/) · [Walid Sharif](https://github.com/walidsharif-dev)
+**[Try Dock School](https://walidsharif-dev.github.io/dock-school/)** · [Watch the 36-second film](https://walidsharif-dev.github.io/dock-school/watch.html) · [Transcript](media/TRANSCRIPT.md) · [Release notes](RELEASE.md)
 
-[![Dock School running in a desktop browser](preview.jpg)](https://walidsharif-dev.github.io/dock-school/)
-
+[![A rover policy drawn as arrows between containers and the delivery pad](media/cover.jpg)](https://walidsharif-dev.github.io/dock-school/)
 
 ## Try the lesson
 
@@ -38,19 +37,27 @@ Freeze a trained policy, move a container and evaluate the original table before
 
 The simulation, yard illustration and controls are local. No third-party model, dataset or runtime service is required.
 
+The seeded generator uses the [Mulberry32 algorithm described by Tommy Ettinger](https://gist.github.com/tommyettinger/46a874533244883189143505d203312c).
+
 ## Run and verify
 
-Use Node.js 24. There are no package downloads, API keys or runtime dependencies. Run these commands from this repository.
+Use Node.js 24. The build needs no package downloads, hosted model or API key.
 
 ```sh
 node --test test.mjs verify-types.mjs
 node build.mjs
 ```
 
-Open `dist/index.html` directly for this experiment. To follow links between projects, serve sibling folders under their repository names or use the published sites. The preview in the release bundle includes all six pages in one file.
+[The model](engine.mjs) calculates the result. [The interface](app.mjs) reads inputs and draws the view. [The build](build.mjs) combines both with the styles and shell into `dist/index.html`. Open that file directly for a single experiment. For the full journey, serve sibling project folders under their repository names. [Setup and feedback](CONTRIBUTING.md) explains how.
 
-The build checks syntax, runtime data types and model behaviour before producing a self-contained HTML page. The Pages workflow tests pull requests. It publishes successful builds from main when Pages uses GitHub Actions. The standalone browser entry point is `app.mjs`, and `engine.mjs` contains the calculation model.
+[Full screenshot](preview.jpg) · [Animated excerpt](media/preview.webp) · [Download MP4](media/demo.mp4) · [English captions](media/demo.vtt)
+
+## What comes next
+
+Keep the default yard and rewards. For seeds 7, 29 and 61 record greedy successes and mean successful steps after 100 and 500 episodes. Retain failures.
+
+[Roadmap](ROADMAP.md) · [Issues](https://github.com/walidsharif-dev/dock-school/issues) · [Security](SECURITY.md) · [Changes](CHANGELOG.md)
 
 ## Credits
 
-Part of Walid Sharif’s Night Shift, developed with AI assistance from OpenAI Codex. The fictional data, graphics and interface were created for this project. The GitHub mark identifies the profile link and belongs to GitHub. No third-party runtime libraries, tracking scripts or hosted fonts are included.
+This fictional experiment is part of [Night Shift](https://walidsharif-dev.github.io/night-shift/), a portfolio by [Walid Sharif](https://walidsharif.com/) in Perth, Western Australia. The project uses simulated data and was developed with assistance from OpenAI Codex. The GitHub mark identifies the profile link and belongs to GitHub. The recording shows the local application with simulated inputs. The code and artwork have no general reuse licence.
