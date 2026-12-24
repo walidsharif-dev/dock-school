@@ -107,3 +107,19 @@ test('Lesson configuration and new table validation', () => {
     assert.notDeepEqual(other.table, trained(29, 100).table)
   }
 })
+
+test('A frozen policy responds to a changed yard without relearning during evaluation', () => {
+  const lesson = trained(29)
+  const table = structuredClone(lesson.table)
+  const reference = evaluate(lesson)
+  assert.equal(reference.greedy.meanSteps, 11)
+  assert.equal(reference.random.successes, 1)
+  lesson.walls = yard(true)
+  for (const policy of Object.values(evaluate(lesson))) {
+    assert.equal(policy.successes, 0)
+    assert.equal(policy.meanSteps, null)
+  }
+  lesson.walls = yard(false)
+  assert.deepEqual(evaluate(lesson), reference)
+  assert.deepEqual(lesson.table, table)
+})
