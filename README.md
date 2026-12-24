@@ -39,6 +39,14 @@ The simulation, yard illustration and controls are local. No third-party model, 
 
 The seeded generator uses the [Mulberry32 algorithm described by Tommy Ettinger](https://gist.github.com/tommyettinger/46a874533244883189143505d203312c).
 
+## When the score stops changing
+
+With the default yard and rewards, train separate lessons with seeds 7, 29 and 61. At both 100 and 500 episodes each greedy policy delivers in 48 of 48 evaluation runs and averages 11 steps. The same four starts repeat in each evaluation. This score cannot tell the trained policies apart on unfamiliar layouts.
+
+Try the [Autonomous Vision Lab](https://huggingface.co/spaces/walidsharif-dev/autonomous-vision-lab) and keep the detector fixed while changing the scene. What would a test have to vary to reveal a weakness in either model?
+
+[Innovation Laboratory](https://walidsharif.com/lab/)
+
 ## Run and verify
 
 Use Node.js 24. The build needs no package downloads, hosted model or API key.
