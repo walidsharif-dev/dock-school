@@ -9,8 +9,23 @@
 <meta property="og:image" content="https://walidsharif-dev.github.io/dock-school/media/cover.jpg"><meta property="og:image:alt" content="A rover policy drawn as arrows between containers and the delivery pad">
 <style>
 *{box-sizing:border-box}body{margin:0 auto;background:#060c15;color:#f6f4ea;font:17px/1.5 system-ui,sans-serif;width:min(1180px,91%)}nav,footer{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;padding:1.5rem 0;border-bottom:1px solid #263545}a{color:#8dd7ff;text-underline-offset:4px}a:focus-visible,video:focus-visible{outline:3px solid #ffc570;outline-offset:4px}h1{font-size:clamp(2.4rem,5vw,4.5rem);margin:.4rem 0;line-height:1.07;letter-spacing:-.06em}h2{font-size:1.2rem;margin:0 0 .8rem}small,time{color:#ffc570;font: .94rem ui-monospace,monospace}small{display:block;margin-top:2.4rem}p{margin:.6rem 0 1.5rem;color:#c3d2e1}section{display:grid;grid-template-columns:1.95fr 1fr;gap:2rem}video{display:block;width:100%;aspect-ratio:8/5;background:#0c1927;border-radius:.6rem}ol{padding:0;margin:0;list-style:none}li{display:flex;gap:.86rem;border-top:1px solid #233448;padding:.65rem 0;font-size:1rem;color:#d2dce7}time{padding-top:.17rem}footer{margin-top:2rem;border-top:1px solid #263545;border-bottom:0}@media(max-width:900px){section{grid-template-columns:1fr;gap:1.25rem}}
+
+.ws-home-link{display:inline-flex;align-items:center;flex:none;vertical-align:middle;text-decoration:none;touch-action:manipulation}
+.ws-home-link .ws-home{box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;gap:7px;flex:none;min-width:46px;min-height:46px;padding:0 13px;border:1px solid #8defff80;border-radius:9px;color:#82f8ff;background:#090e25;font:700 15px/1.2 system-ui,sans-serif;letter-spacing:normal;text-transform:none;white-space:nowrap}
+.ws-home-link .ws-home svg{display:block;flex:none;width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8}
+.ws-home-link:hover .ws-home,.ws-home-link:focus-visible .ws-home{color:white;background:#15274b;border-color:#72f7ff}
+.ws-home-link:focus-visible{outline:3px solid #ffc857;outline-offset:2px;border-radius:9px}
+@media(max-width:600px){.ws-home-link .ws-home{min-height:44px;min-width:44px;padding:0}.ws-home-link .ws-home span{display:none}}
+@media print{.ws-home-link .ws-home{display:none}}
+
+header nav{align-items:center;gap:8px 18px}
+header .ws-home-link + a{margin-right:auto}
+@media(max-width:560px){
+ header nav{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;padding:14px 0;font-size:15px}
+ header .ws-home-link{grid-row:span 2}
+}
 </style></head>
-<body><nav aria-label="Portfolio"><a href="../night-shift/">Walid Sharif · Night Shift</a><a href="./index.html">Try Dock School</a></nav>
+<body><header><nav aria-label="Portfolio"><a class="ws-home-link" href="https://walidsharif.com/" aria-label="Home · walidsharif.com" title="Back to walidsharif.com"><span class="ws-home"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M3 10 12 3l9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/></svg><span>Home</span></span></a><a href="../night-shift/">Walid Sharif · Night Shift</a><a href="./index.html">Try Dock School</a></nav></header>
 <main><small>36 seconds · Simulated data</small><h1>Dock School</h1><p>What did the rover learn?</p>
 <section aria-label="Demonstration"><div>
 <video controls playsinline preload="none" poster="media/poster.jpg" aria-label="Dock School silent demonstration with on-screen captions">
